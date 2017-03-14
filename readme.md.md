@@ -1,0 +1,1 @@
+Doing an app on ionic and releasing it to IOS app store
